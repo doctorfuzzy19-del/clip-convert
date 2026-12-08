@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clip Convert – YouTube Downloader</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Clip Convert</h1>
+            <p>Paste a YouTube link, choose quality, and download.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="url" id="youtube-url" placeholder="https://www.youtube.com/watch?v=..." />
+                <button id="fetch-btn">Get Info</button>
+            </div>
+
+            <div id="video-info" class="hidden">
+                <img id="thumbnail" src="" alt="Video thumbnail" />
+                <h2 id="video-title"></h2>
+                <div class="format-selector">
+                    <label for="quality-select">Select quality:</label>
+                    <select id="quality-select"></select>
+                </div>
+                <button id="download-btn">⬇️ Download</button>
+            </div>
+
+            <div id="status" class="status hidden"></div>
+        </main>
+
+        <footer>
+            <p>For personal use only. Respect copyright laws.</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
