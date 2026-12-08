@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: clip-convert
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      # Render generates a random password; read it in the dashboard under Environment.
+      # Log in with any username and that password.
+      - key: APP_PASSWORD
+        generateValue: true
